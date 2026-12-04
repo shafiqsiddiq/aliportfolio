@@ -9,12 +9,18 @@ import Writing from './components/Writing';
 import Career from './components/Career';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import ScrollUI from './components/ScrollUI';
+import useScrollReveal from './hooks/useScrollReveal';
 import './App.css';
+import './redesign.css';
 
 export default function App() {
+  useScrollReveal();
+
   return (
     <div className="portfolio-app">
       <a className="skip" href="#main">Skip to content</a>
+      <ScrollUI />
       <Navbar />
       <main id="main">
         <Hero />

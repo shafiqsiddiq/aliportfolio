@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import CredentialTicker from './CredentialTicker';
+import CountUp from './CountUp';
 
 export default function Hero() {
   const [activeStep, setActiveStep] = useState(0);
@@ -84,7 +85,7 @@ export default function Hero() {
                   <Layers size={16} className="metric-icon" />
                   <span className="metric-chip">Scale</span>
                 </div>
-                <strong className="metric-number">8</strong>
+                <strong className="metric-number"><CountUp value="8" /></strong>
                 <span className="metric-label">Programme Sectors</span>
                 <small className="metric-hint">WASH, Education, Microfinance...</small>
               </div>
@@ -94,7 +95,7 @@ export default function Hero() {
                   <Database size={16} className="metric-icon" />
                   <span className="metric-chip">Audit</span>
                 </div>
-                <strong className="metric-number">3,527</strong>
+                <strong className="metric-number"><CountUp value="3,527" /></strong>
                 <span className="metric-label">Schools Monitored</span>
                 <small className="metric-hint">Punjab School Meal Initiative</small>
               </div>
@@ -104,7 +105,7 @@ export default function Hero() {
                   <TrendingUp size={16} className="metric-icon" />
                   <span className="metric-chip">Impact</span>
                 </div>
-                <strong className="metric-number">449k+</strong>
+                <strong className="metric-number"><CountUp value="449k+" /></strong>
                 <span className="metric-label">Beneficiaries Reached</span>
                 <small className="metric-hint">Verified Student Enrollment</small>
               </div>
